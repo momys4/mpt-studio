@@ -1,0 +1,6 @@
+{
+  "name": "MPT Studio",
+  "description": "Industrial minimalist frontend control panel for a local MoneyPrinterTurbo backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
